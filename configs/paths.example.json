@@ -1,0 +1,31 @@
+{
+  "centers": "../private/centers.csv",
+  "validation_blocks": "../private/blocks.csv",
+  "augmentation_seed": 42,
+  "rasters": {
+    "Tianjin": {
+      "img": "../private/Tianjin/img.tif",
+      "building_height": "../private/Tianjin/building_height.tif",
+      "road_distance": "../private/Tianjin/road_distance.tif",
+      "road_mask": "../private/Tianjin/road_mask.tif",
+      "road_width": "../private/Tianjin/road_width.tif",
+      "noise": "../private/Tianjin/noise.tif"
+    },
+    "Shijiazhuang": {
+      "img": "../private/Shijiazhuang/img.tif",
+      "building_height": "../private/Shijiazhuang/building_height.tif",
+      "road_distance": "../private/Shijiazhuang/road_distance.tif",
+      "road_mask": "../private/Shijiazhuang/road_mask.tif",
+      "road_width": "../private/Shijiazhuang/road_width.tif",
+      "noise": "../private/Shijiazhuang/noise.tif"
+    },
+    "Beijing": {
+      "img": "../private/Beijing/img.tif",
+      "building_height": "../private/Beijing/building_height.tif",
+      "road_distance": "../private/Beijing/road_distance.tif",
+      "road_mask": "../private/Beijing/road_mask.tif",
+      "road_width": "../private/Beijing/road_width.tif",
+      "noise": "../private/Beijing/noise.tif"
+    }
+  }
+}
